@@ -3,6 +3,19 @@
 (function (root) {
   var COMICS = [
     {
+      id: "dongzhi-zuodong",
+      title: "做冬，慢慢食",
+      published: "2026-12-19",
+      src: "/yangsheng/art/comics/dongzhi-zuodong.jpg?v=1",
+      width: 1152,
+      height: 864,
+      alt: "四格漫畫：冬至晚飯，阿力同豆豆坐喺古式飯廳。豆豆話冬至做冬啦，今晚我要食晒成枱！阿力話一家人坐埋食飯，梗係開心啦。阿力話不過菜式咁多，慢慢食，七八分飽就夠啦。豆豆話咁我留肚，等陣食湯圓！",
+      links: [
+        { href: "/yangsheng/season/winter", label: "睇冬季養生：冬藏補腎 ›" },
+        { href: "/yangsheng/jieqi/#dongzhi", label: "冬至節氣 ›" }
+      ]
+    },
+    {
       id: "daxue-deng-xue",
       title: "等雪，不如早瞓",
       published: "2026-12-19",
