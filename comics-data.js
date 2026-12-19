@@ -3,6 +3,19 @@
 (function (root) {
   var COMICS = [
     {
+      id: "daxue-deng-xue",
+      title: "等雪，不如早瞓",
+      published: "2026-12-19",
+      src: "/yangsheng/art/comics/daxue-deng-xue.jpg?v=1",
+      width: 1152,
+      height: 864,
+      alt: "四格漫畫：阿力同豆豆喺湖邊亭榭。豆豆話大雪喎，點解仲未見雪？阿力話澳門好少落雪㗎，大雪係講日短夜長；阿力話所以呢，我哋要順應時節，早啲上床瞓覺；夜晚豆豆挨住阿力，話咁我都早啲瞓，睇下發夢見唔見到落雪啦。",
+      links: [
+        { href: "/yangsheng/season/winter", label: "睇冬季養生：冬藏補腎 ›" },
+        { href: "/yangsheng/#jq-note", label: "大雪節氣小記 ›" }
+      ]
+    },
+    {
       id: "xiaoxue-bu-xu",
       title: "唔虛，所以不受補",
       published: "2026-11-28",
